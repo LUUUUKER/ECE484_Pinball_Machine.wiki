@@ -57,7 +57,7 @@ Weakness of the design:
 ![image](https://github.com/LUUUUKER/ECE484_Pinball_Machine/assets/92650444/935f0ce4-cbd8-41e9-a41d-325532c64d8f)
 
 > ### Circuit Diagram
-![image](https://github.com/LUUUUKER/ECE484_Pinball_Machine/assets/92650444/1b30d55c-6a71-425e-a76e-6ef5ab12b3ec)
+![image](https://github.com/LUUUUKER/ECE484_Pinball_Machine/assets/92650444/c5df436e-f727-4db8-b331-5ebbcee3d459)
 
 > ### Mechanical structure
 The most important mechanial structure for this porject is gear and rack set. It is a very efficient way to convert rotational motion to linear motion.
