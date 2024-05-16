@@ -65,6 +65,12 @@ For our machine, we will attach a gear to a servo motor's shaft. There is a rect
 
 ![image](https://github.com/LUUUUKER/ECE484_Pinball_Machine/assets/92650444/abe452dc-010c-424b-8f35-fe49248c8892)
 
+**The hook-rubber-bands structure:**
+To make sure the gear can bit the rack fully. I used 2 hooks and 2 rubber bands to pull the servo motor down. This structure is optional if the better connection structure been used.
+
+![image](https://github.com/LUUUUKER/ECE484_Pinball_Machine/assets/92650444/7b5e671e-98a9-408e-ae1b-9e2576728bf5)
+
+
 ***
 ## 4. Code
 The logic of the controlling is not complicated. Since there are 2 servo motors, it is necessary to create 2 servo objects using function `Myservo.attach(ServoPin)` of Servo library. The rotation obstacles can rotate from 0 degree to 180 degrees. The linear motion obstacle can move any distance from the center position. It depends on the size of the gear. The larger the gear, the longger the distance because the circumference of the gear is larger.
